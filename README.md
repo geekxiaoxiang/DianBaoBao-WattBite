@@ -1,8 +1,26 @@
 # 电饱饱 / DianBaoBao 0.6.0
 
-交互式Android电池小组件与横屏充电待机工具。原生Java、简中/繁中/英文、无广告，无产品联网权限。本快照用于GitHub整理和团队iOS开发交接。
+交互式Android电池小组件与横屏充电待机工具。原生Java、简中/繁中/英文、无广告，无产品联网权限。
+电饱饱更新说明
+本次改动：
+1. 小组件节流定时刷新（不监听解锁、不新增任何权限）
+未充电亮屏 5 分钟、充电亮屏 2 分钟刷新一次；息屏时跳过重绘、不唤醒 CPU。
+15 分钟兜底，防止进程被系统回收后断链（息屏时同样跳过重绘）。
 
-**接手先读：[交接导航](handoff-docs/README.md) → [iOS移植说明](handoff-docs/IOS_HANDOFF.md)。** 本包没有已完成的iOS客户端；iOS公开API不能原样读取Android版所有电池参数。
+2. 插拔电源自动在 2 分钟 / 5 分钟间切换，删除全部小组件时自动取消定时。
+
+3. 修复之前系统底层对桌面小组件半小时刷新甚至一直不刷新数据的问题。配合手动刷新按钮。如有需要实时监听数据，可在APP中打开“开启持续监测”功能。
+## 预览
+<p align="center">
+  <img width="23.5%" src="https://github.com/user-attachments/assets/36b836da-0eab-4b13-9fda-6a0297801b3e" />
+  <img width="23.5%" src="https://github.com/user-attachments/assets/da85af69-264d-4c57-8d9c-879a2a701a6a" />
+  <img width="23.5%" src="https://github.com/user-attachments/assets/43f72d38-ccc0-45be-81cb-cbac28111e40" />
+  <img width="23.5%" src="https://github.com/user-attachments/assets/f0946a8f-11a4-4660-a864-7aec8af3bb64" />
+  <br />
+  <img width="23.5%" src="https://github.com/user-attachments/assets/85ee4cd3-ee77-41d2-8b90-0d5ae8d346d6" />
+  <img width="23.5%" src="https://github.com/user-attachments/assets/7501a022-dc51-48f8-9bdd-fed91b6369ed" />
+  <img width="23.5%" src="https://github.com/user-attachments/assets/e1d76aca-d596-49e7-81f7-87442b3289d3" />
+</p>
 
 ## 目录
 
@@ -23,10 +41,6 @@
 
 0.6.0的“前台横屏自动进入”需要电饱饱主界面可见、接电并已横屏；系统屏保需用户在系统设置选用。不是任意App后台自动弹出，也不是硬件AOD。
 
-## 预览
-
-![横屏充电待机预览](screenshots/v0.6.0/standby-digital-zh-native-preview.png)
-
 ## 验证与构建
 
 ```sh
@@ -34,6 +48,6 @@ python tools/verify-package.py
 python qa/check-localization.py
 ```
 
-Android构建和依赖准备见[构建说明](handoff-docs/BUILD_AND_VERIFY.md)。签名私钥、密码、SDK/JDK、构建缓存均不随包提供；新机签名不同，不能直接覆盖旧签名安装。详细问题见[已知问题](handoff-docs/KNOWN_ISSUES.md)。
+签名私钥、密码、SDK/JDK、构建缓存均不随包提供；新机签名不同，不能直接覆盖旧签名安装。
 
 许可证尚未由所有者选定，本次没有擅自授予开源许可。上传仓库和公开范围由所有者自行决定。
