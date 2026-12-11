@@ -1,0 +1,27 @@
+{
+  "baseline": "0.5.2",
+  "main_onCreate_sha256": "645bc55bb83eaeef35e4e41fa0911cf981e2e437ddcb4aeedf51c2af1dac3583",
+  "files": {
+    "app/src/main/res/layout/battery_widget_compact.xml": "b3d7c572b7fa42e240a7263aa67b6e2b3bbe2dcbf737e07ffd344c776e92fd7f",
+    "app/src/main/res/layout/battery_widget_premium.xml": "252950a7cb15cc0830e1d366d41a7ad1df47bb96d5eb0903e8e96db9bd620ad3",
+    "app/src/main/res/drawable/ic_bell.xml": "53f912ee471d187589081f5af557d435f304e0adb476e07e0ef6967a876cd73a",
+    "app/src/main/res/drawable/ic_bell_active.xml": "a337ee5dee2578b2f367e592342d94576c3e4e56a7dbd22b11b87916eb9716dc",
+    "app/src/main/res/drawable/ic_bolt.xml": "a8bf7ccb474996e2a2b3e307310080ccab267bff444740e1671f9ecf283d1372",
+    "app/src/main/res/drawable/ic_launcher.xml": "3e80887bd40f330a7d72b23fafa93703d05f714a0d61f33593dd55863ee55e78",
+    "app/src/main/res/drawable/ic_notification.xml": "009b6cc6646d1400b5b095da86bea8433dc4c7aa3e309004d7e9eb78704564c2",
+    "app/src/main/res/drawable/ic_parameters.xml": "759ba3ef51ed96e2fd3b8f11e8305ec2601a215cfa8d8117a1f7e2f5dcf1d71e",
+    "app/src/main/res/drawable/ic_pause.xml": "13c037be53332004a0e73f4aff291a06f01c758bd8b44b1928c564bdc32f973c",
+    "app/src/main/res/drawable/ic_power.xml": "82e8ab36ae08bd571ec01c568722d8487188e7a320007b67a462ddc728393178",
+    "app/src/main/res/drawable/ic_refresh.xml": "82dd37ab33c17cc92f8ae67446f5e2ec398292771b2e11a859363b61100968f0",
+    "app/src/main/res/drawable/ic_temperature.xml": "e41268b18799718361d64c91a1129957acf523e8000d1f1492dd41dc9ee6acdf",
+    "app/src/main/res/drawable/widget_action_inset.xml": "69f2fb6f0d9185873f80019cc5d2fcdf06cc5f8785475e42357b32a1cf3de39b",
+    "app/src/main/res/drawable/widget_bg.xml": "04e69de3d9d7ec1de3b64db6e1a5082b7b48fe9f4fa220bacd75f2c0a356789f",
+    "app/src/main/res/drawable/widget_button.xml": "152f69532b028fca4addd2be43b307ac39eadd796a6896e8415c8bb35febcc9e",
+    "app/src/main/res/drawable/widget_gauge_idle.xml": "62698522bfe57eb80d3d627b34699a6a122bf2d234da18c6364228af7e5cbe17",
+    "app/src/main/res/drawable/widget_metric.xml": "cb5b2e651dc436acbafd820b7eb58865ffc497452a7127db8894db88cff4a535",
+    "app/src/main/res/drawable/widget_metric_inset.xml": "ca2bbadc654ddf05aacaa9323ae17e16820348984409ab7fca1596d81da18afd",
+    "app/src/main/res/values/styles.xml": "02202e0ba7855bd4ee6bf4b89bddc7312f8811a09ffb6fe31cac3837addfa94d",
+    "app/src/main/java/com/dianbaobao/app/BatteryWidget.java": "c6eb280da723c9182cd6f6e1ab6c4d6c0f4e1659eea6e6f5ace5c460111a6b3c",
+    "app/src/main/java/com/dianbaobao/app/GaugeView.java": "562f307951ee1a09376d49184722e96f9a59f2eea25f431ae51cfcc591f73fb1"
+  }
+}

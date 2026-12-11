@@ -1,0 +1,1 @@
+PASS: an ordinary launch did not set the monitor running state. Actual Android foreground-service and background restrictions require real-device verification.
