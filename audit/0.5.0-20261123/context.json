@@ -1,0 +1,7 @@
+{
+  "apk": "dist/DianBaoBao-0.5.0.apk",
+  "apkSha256": "3DCA0FE1FBDDA4AB47DF97B692AFF2BA99E2F735D3BAB68AB284782D380DB187",
+  "rebuild": "audit\\0.5.0-20261123\\rebuild-20261123-144932-204",
+  "date": "2026-11-23",
+  "productSourceModified": false
+}

@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">"電飽飽"</string>
+    <string name="widget_description" formatted="false">"約4×2格的雙行充電參數。點一下重新整理、切換參數、一鍵開關電量達標提醒；提醒不會停止充電。"</string>
+    <string name="not_provided" formatted="false">"裝置未提供"</string>
+    <string name="state_full" formatted="false">"已吃飽 · 電量充足"</string>
+    <string name="state_charging" formatted="false">"正在充電"</string>
+    <string name="state_waiting" formatted="false">"已接電 · 暫未充入"</string>
+    <string name="state_battery" formatted="false">"電池供電中"</string>
+    <string name="state_unknown" formatted="false">"電池狀態未知"</string>
+    <string name="source_charger" formatted="false">"充電器"</string>
+    <string name="source_wireless" formatted="false">"無線充電"</string>
+    <string name="source_none" formatted="false">"未接電源"</string>
+    <string name="source_external" formatted="false">"外部電源"</string>
+    <string name="full_message" formatted="false">"今天也電力滿滿"</string>
+    <string name="wait_resume" formatted="false">"等待手機恢復充電"</string>
+    <string name="feed_message" formatted="false">"等你來餵一口電"</string>
+    <string name="eta_unavailable" formatted="false">"系統暫未提供充滿預估"</string>
+    <string name="health_good" formatted="false">"系統狀態正常"</string>
+    <string name="health_hot" formatted="false">"系統回報過熱"</string>
+    <string name="health_cold" formatted="false">"系統回報低溫"</string>
+    <string name="health_dead" formatted="false">"系統回報電池異常"</string>
+    <string name="health_voltage" formatted="false">"系統回報過壓"</string>
+    <string name="health_failure" formatted="false">"系統回報故障"</string>
+    <string name="monitor_error" formatted="false">"監測未能啟動，請開啟電飽飽重試。"</string>
+    <string name="alert_error" formatted="false">"提醒監測未啟動，請開啟電飽飽重試。"</string>
+    <string name="allow_alert_error" formatted="false">"請允許提醒通知後重試。"</string>
+    <string name="widget_full" formatted="false">"已經充滿"</string>
+    <string name="widget_plugged" formatted="false">"已連接電源"</string>
+    <string name="widget_loading" formatted="false">"讀取電池中"</string>
+    <string name="mode_note" formatted="false">"。優先顯示驅動協定；讀不到時按電池淨功率分檔。點一下開啟電飽飽查看依據。"</string>
+    <string name="battery_prefix" formatted="false">"電量 "</string>
+    <string name="unknown" formatted="false">"未知"</string>
+    <string name="open_suffix" formatted="false">"，點一下開啟電飽飽"</string>
+    <string name="metric_temp" formatted="false">"電池溫度"</string>
+    <string name="metric_voltage" formatted="false">"電池電壓"</string>
+    <string name="metric_source" formatted="false">"電源類型"</string>
+    <string name="metric_current" formatted="false">"淨電流"</string>
+    <string name="metric_health" formatted="false">"系統狀態"</string>
+    <string name="metric_power" formatted="false">"淨功率≈"</string>
+    <string name="metric_charge" formatted="false">"剩餘電荷"</string>
+    <string name="health_prefix" formatted="false">"系統回報"</string>
+    <string name="retry_app" formatted="false">"請開啟App重試"</string>
+    <string name="updated_suffix" formatted="false">"更新，"</string>
+    <string name="monitor_running" formatted="false">"持續監測中"</string>
+    <string name="manual_mode" formatted="false">"事件與手動重新整理"</string>
+    <string name="switch_metrics" formatted="false">"切換參數"</string>
+    <string name="alert_suffix" formatted="false">"% 提醒"</string>
+    <string name="charge_alert" formatted="false">"充電提醒"</string>
+    <string name="off" formatted="false">"關閉"</string>
+    <string name="on" formatted="false">"開啟"</string>
+    <string name="alert_accessibility_suffix" formatted="false">"%電量達標提醒；僅通知，不控制充電"</string>
+    <string name="not_provided_short" formatted="false">"未提供"</string>
+    <string name="mode_slow" formatted="false">"慢充"</string>
+    <string name="mode_fast" formatted="false">"快充"</string>
+    <string name="mode_super" formatted="false">"超級快充"</string>
+    <string name="mode_unknown" formatted="false">"檔位未知"</string>
+    <string name="protocol_prefix" formatted="false">"協定線索："</string>
+    <string name="protocol_unavailable" formatted="false">"裝置未開放可讀取的協定節點。\n一般應用程式無法保證讀取 PD/PPS/QC/小米私有協定的完整交握結果。"</string>
+    <string name="protocol_caution" formatted="false">"\n僅為驅動線索，並非完整交握紀錄；數字快充類型需實機驗證，暫不對應至快充檔位。"</string>
+    <string name="protocol_ambiguous" formatted="false">"未明確指出目前類型（保留原始值）"</string>
+    <string name="protocol_pd" formatted="false">"USB PD（未明確指出 PPS）"</string>
+    <string name="protocol_qc" formatted="false">"HVDCP / QC 線索"</string>
+    <string name="protocol_qc3" formatted="false">"HVDCP 3 / QC 3 線索"</string>
+    <string name="protocol_dcp" formatted="false">"USB DCP（不代表完整快充協定）"</string>
+    <string name="protocol_type_c" formatted="false">"USB Type-C（未明確指出 PD/PPS）"</string>
+    <string name="protocol_unmapped" formatted="false">"尚未支援的驅動值"</string>
+    <string name="gauge_full" formatted="false">"電力滿滿"</string>
+    <string name="gauge_fed" formatted="false">"今天也吃飽了"</string>
+    <string name="gauge_eta" formatted="false">"預計充滿"</string>
+    <string name="system_unavailable" formatted="false">"系統暫未提供"</string>
+    <string name="tagline" formatted="false">"充電小飯堂"</string>
+    <string name="intro" formatted="false">"給手機餵點電，把參數看明白。"</string>
+    <string name="reading" formatted="false">"正在讀取電池…"</string>
+    <string name="voltage" formatted="false">"電壓"</string>
+    <string name="current" formatted="false">"電流"</string>
+    <string name="power" formatted="false">"功率≈"</string>
+    <string name="temperature" formatted="false">"溫度"</string>
+    <string name="power_note" formatted="false">"淨功率≈電池電壓×淨電流；非充電器輸入功率。\n正值表示流入電池，負值表示電池供電。"</string>
+    <string name="start_monitor" formatted="false">"開啟持續監測"</string>
+    <string name="refresh_action" formatted="false">"↻ 重新整理"</string>
+    <string name="refresh_done" formatted="false">"已讀取最新電池資料"</string>
+    <string name="desktop_title" formatted="false">"把電飽飽端上桌面"</string>
+    <string name="desktop_intro" formatted="false">"約4×2格，電量與參數一眼看清。\n桌面直接重新整理、切換參數、開關電量提醒。"</string>
+    <string name="add_widget" formatted="false">"＋ 新增桌面小工具"</string>
+    <string name="energy_title" formatted="false">"這一段，吃了多少電？"</string>
+    <string name="energy_note" formatted="false">"僅累加本段監測中已取樣的正向電池淨能量。\n暫停、程序結束和長時間休眠的空白不補算；並非插座電量計。"</string>
+    <string name="settings_title" formatted="false">"小飯堂設定"</string>
+    <string name="current_settings" formatted="false">"電流讀取調整"</string>
+    <string name="charging_details_action" formatted="false">"充電檔位與協定 · 查看依據"</string>
+    <string name="diagnostic_action" formatted="false">"手機支援資訊 · 複製診斷"</string>
+    <string name="help_action" formatted="false">"小米背景設定與使用說明"</string>
+    <string name="footer" formatted="false">"電飽飽 0.6.0 · 本機紀錄 · 無廣告\n不申請網路、簡訊、位置或儲存空間權限"</string>
+    <string name="not_charging" formatted="false">"未充電"</string>
+    <string name="pause_monitor" formatted="false">"暫停持續監測"</string>
+    <string name="update_separator" formatted="false">" 更新 · "</string>
+    <string name="widget_monitor_active" formatted="false">"桌面監測已開啟"</string>
+    <string name="widget_manual" formatted="false">"桌面隨系統事件或手動更新"</string>
+    <string name="monitor_retry" formatted="false">"監測未啟動，請在此重新開啟"</string>
+    <string name="samples_empty" formatted="false">"開啟持續監測後，開始記錄這一段取樣。"</string>
+    <string name="samples_no_power" formatted="false">"暫無有效充電功率取樣\n"</string>
+    <string name="sample_energy_format" formatted="false">"已取樣淨充入 ≈ %.3f Wh\n"</string>
+    <string name="samples_format" formatted="false">"%d 次讀數 · %s 開始%s"</string>
+    <string name="paused_suffix" formatted="false">" · 已暫停"</string>
+    <string name="alert_prefix" formatted="false">"電量提醒："</string>
+    <string name="enabled" formatted="false">"已開啟"</string>
+    <string name="not_running" formatted="false">"尚未執行"</string>
+    <string name="notification_permission_title" formatted="false">"允許電飽飽傳送通知"</string>
+    <string name="notification_permission_body" formatted="false">"持續監測會顯示執行狀態，並在達到設定電量時提醒你。請允許通知；也可以先只用桌面手動重新整理。"</string>
+    <string name="continue_action" formatted="false">"繼續"</string>
+    <string name="manual_action" formatted="false">"先手動重新整理"</string>
+    <string name="enable_alert_title" formatted="false">"請開啟電量提醒通知"</string>
+    <string name="enable_alert_body" formatted="false">"電量達標提醒需要允許應用程式通知，並開啟「電量達標提醒」通知類別。"</string>
+    <string name="open_settings" formatted="false">"開啟應用程式設定"</string>
+    <string name="monitor_only" formatted="false">"關閉提醒，僅監測"</string>
+    <string name="cancel" formatted="false">"取消"</string>
+    <string name="monitor_failed_title" formatted="false">"監測暫未啟動"</string>
+    <string name="monitor_failed_body" formatted="false">"\n請檢查系統對電飽飽的背景執行限制後重試。"</string>
+    <string name="okay" formatted="false">"知道了"</string>
+    <string name="manual_allowed_title" formatted="false">"可以繼續手動使用"</string>
+    <string name="manual_allowed_body" formatted="false">"桌面重新整理和切換參數不受影響。若要使用持續監測與提醒，可在系統設定中允許通知。"</string>
+    <string name="pin_manual_title" formatted="false">"手動新增小工具"</string>
+    <string name="pin_manual_body" formatted="false">"長按手機桌面空白處 → 新增小工具 → 找到「電飽飽」。\n\n部分小米桌面會放在「Android 小工具」清單中。新增後可長按拖動邊框調整大小。"</string>
+    <string name="alert_80" formatted="false">"80%：吃到八分飽"</string>
+    <string name="alert_90" formatted="false">"90%：再來一小口"</string>
+    <string name="alert_100" formatted="false">"100%：電力滿滿"</string>
+    <string name="disable_alert" formatted="false">"關閉提醒"</string>
+    <string name="alert_settings_title" formatted="false">"電量達標提醒（需持續監測）"</string>
+    <string name="calibration_intro" formatted="false">"預設遵循 Android 標準：原始值單位為 μA，正值表示流入電池。僅在讀數明顯異常且確認裝置差異後修改。"</string>
+    <string name="calibration_ma" formatted="false">"廠商原始值實際為 mA"</string>
+    <string name="calibration_reverse" formatted="false">"反轉電流方向"</string>
+    <string name="save" formatted="false">"儲存"</string>
+    <string name="calibration_saved" formatted="false">"已儲存。可重新開啟監測，開始新一段取樣。"</string>
+    <string name="calibration_reset" formatted="false">"恢復預設"</string>
+    <string name="diagnostic_header" formatted="false">"電飽飽 0.6.0 裝置資訊\n"</string>
+    <string name="diag_status" formatted="false">"\n狀態："</string>
+    <string name="diag_source" formatted="false">"\n電源："</string>
+    <string name="diag_level" formatted="false">"\n電量："</string>
+    <string name="diag_voltage" formatted="false">"%\n電壓："</string>
+    <string name="diag_raw_current" formatted="false">"\nCURRENT_NOW 原始值："</string>
+    <string name="unsupported" formatted="false">"不支援"</string>
+    <string name="diag_current" formatted="false">"\n換算後淨電流："</string>
+    <string name="diag_average" formatted="false">"\n平均淨電流："</string>
+    <string name="diag_power" formatted="false">"\n估算淨功率："</string>
+    <string name="diag_temp" formatted="false">"\n溫度："</string>
+    <string name="diag_counter" formatted="false">"\n剩餘電荷計數："</string>
+    <string name="diag_capacity_note" formatted="false">"（非設計容量）\n電池狀態："</string>
+    <string name="diag_ma" formatted="false">"\n電流mA調整："</string>
+    <string name="diag_reverse" formatted="false">"\n方向反轉："</string>
+    <string name="diag_monitor" formatted="false">"\n持續監測："</string>
+    <string name="diag_eta" formatted="false">"\n系統充滿預估毫秒："</string>
+    <string name="diagnostic_title" formatted="false">"手機支援資訊"</string>
+    <string name="copy" formatted="false">"複製資訊"</string>
+    <string name="diagnostic_clip" formatted="false">"電飽飽診斷"</string>
+    <string name="copied" formatted="false">"已複製，可貼給開發者檢查"</string>
+    <string name="cap_mode" formatted="false">"充電檔位："</string>
+    <string name="cap_not_charging" formatted="false">"目前未充電"</string>
+    <string name="cap_current" formatted="false">"\n系統 max_charging_current："</string>
+    <string name="cap_voltage" formatted="false">"\n系統 max_charging_voltage："</string>
+    <string name="cap_reported" formatted="false">"\n目前系統能力線索："</string>
+    <string name="cap_peak" formatted="false">"\n連續觀測本次最高能力："</string>
+    <string name="cap_note" formatted="false">"\n（以上均非目前輸入實測功率，亦非充電器標示功率；-1 表示未提供。）"</string>
+    <string name="cap_explanation" formatted="false">"\n\n優先顯示裝置驅動開放的目前協定，例如 USB PD PPS、USB PD、QC。唯讀驅動線索不等於完整交握認證；USB SDP/DCP/CDP/Type-C 僅為連接埠類型，保留在詳情中，不覆蓋功率分檔。未適配的數字類型不猜測含義，支援類型清單中只有明確標為目前項目的類型才用於顯示。\n\n讀不到可識別協定時，使用目前電池淨功率：0至10W（含10W）慢充；大於10W至25W（含25W）快充；大於25W超級快充。是本App的顯示規則，不是統一業界標準，也不是充電器銘牌功率。若協定及有效淨功率皆不可用，顯示檔位未知。\n\n功率檔位會隨淨功率變化，不反推充電器最大能力。系統上限及本次最高能力仍作為診斷資訊顯示，不決定無協定時的檔位。\n\n自動協定讀取在背景執行緒嘗試，連續觀察時最多約每15秒重新嘗試一次，不會因此啟動持續監測。觀察到拔電、切換電源或超過90秒的觀察間斷後清除舊協定；未觀察到的快速拔插無法可靠重建。\n\n"</string>
+    <string name="charging_details_title" formatted="false">"充電檔位與協定"</string>
+    <string name="protocol_reading" formatted="false">"正在嘗試讀取系統協定線索…"</string>
+    <string name="protocol_unplugged" formatted="false">"未接電源，暫不讀取可能殘留的驅動協定值。"</string>
+    <string name="protocol_source_changed" formatted="false">"電源狀態已改變，請重新開啟此頁讀取。"</string>
+    <string name="help_title" formatted="false">"讓小飯堂正常營業"</string>
+    <string name="help_body" formatted="false">"① 首次開啟後，新增桌面小工具。\n\n② 未開啟持續監測時，收到系統電池狀態或接電、斷電事件會重新整理小工具；系統休眠、程序結束及背景限制可能延遲或阻止事件，無法保證秒級更新。手動重新整理與切換參數仍可用。開啟持續監測後，亮屏約每10秒取樣，熄屏會降低頻率；系統休眠可能延遲更新。\n\n③ 若監測被暫停，請在應用程式資訊中檢查背景執行、電池策略及自動啟動設定；不同手機或小米 HyperOS 版本的名稱可能不同。重新啟動手機或強制停止後，需手動重新開啟監測。\n\n④ 達標提醒不會停止充電。電池淨功率為估算值；電芯配置、廠商讀數差異和手機本身耗電，都會影響它與充電器功率的對應關係。\n\n⑤ 不支援的參數顯示「裝置未提供」或「未提供」。診斷資訊僅在本機顯示，由你決定是否複製分享。"</string>
+    <string name="channel_monitor" formatted="false">"持續監測狀態"</string>
+    <string name="channel_monitor_description" formatted="false">"顯示目前充電參數，可隨時停止"</string>
+    <string name="channel_alert" formatted="false">"電量達標提醒"</string>
+    <string name="alert_notification_title" formatted="false">"電飽飽：已達到 "</string>
+    <string name="current_level_prefix" formatted="false">"目前電量 "</string>
+    <string name="alert_notification_suffix" formatted="false">"% · 這是提醒，手機仍自行管理充電。"</string>
+    <string name="power_unavailable" formatted="false">"淨功率暫不可用"</string>
+    <string name="notification_power_format" formatted="false">"電池淨功率≈%.2f W"</string>
+    <string name="notification_app_prefix" formatted="false">"電飽飽 · "</string>
+    <string name="tap_details" formatted="false">" · 點一下查看"</string>
+    <string name="pause_monitor_short" formatted="false">"暫停監測"</string>
+    <string name="widget_gauge_accessibility" formatted="false">"電量，點一下開啟電飽飽"</string>
+    <string name="widget_refresh_accessibility" formatted="false">"立即重新整理充電資料"</string>
+    <string name="widget_switch_accessibility" formatted="false">"切換充電參數和電池詳情"</string>
+    <string name="widget_alert_accessibility" formatted="false">"開啟電量達標提醒，需要持續監測"</string>
+    <string name="refresh_short" formatted="false">"重新整理"</string>
+    <string name="refresh_hint" formatted="false">"點一下重新整理"</string>
+    <string name="reading_short" formatted="false">"正在讀取"</string>
+    <string name="gauge_after_add" formatted="false">"新增後顯示電量，點一下開啟電飽飽"</string>
+    <string name="refresh_data_hint" formatted="false">"點一下重新整理以讀取資料"</string>
+    <string name="battery_net_note" formatted="false">"電池端淨值 · 功率估算"</string>
+    <string name="thermal_details" formatted="false">"溫度詳情"</string>
+    <string name="start_monitor_short" formatted="false">"開啟監測"</string>
+    <string name="widget_name" formatted="false">"電飽飽 · 雙行充電參數"</string>
+    <string name="duration_hours_minutes" formatted="false">"%1$d小時%2$d分鐘"</string>
+    <string name="duration_minutes" formatted="false">"%1$d分鐘"</string>
+    <string name="eta_format" formatted="false">"系統預估 %s充滿"</string>
+    <string name="cap_display_source" formatted="false">"\n顯示依據："</string>
+    <string name="cap_source_protocol" formatted="false">"驅動協定線索"</string>
+    <string name="cap_source_power" formatted="false">"目前電池淨功率"</string>
+    <string name="done" formatted="false">"完成"</string>
+    <string name="glass_alert_hint" formatted="false">"到量時提醒，不會停止充電。提醒需要持續監測。"</string>
+    <string name="glass_unit_title" formatted="false">"裝置原始電流單位"</string>
+    <string name="glass_unit_ua" formatted="false">"μA · 標準"</string>
+    <string name="glass_unit_ma" formatted="false">"mA · 適配"</string>
+    <string name="glass_reverse_hint" formatted="false">"修正充入與放電的正負號"</string>
+    <string name="glass_settings_short" formatted="false">"設定"</string>
+    <string name="standby_title" formatted="false">"橫向充電待機"</string>
+    <string name="standby_service" formatted="false">"電飽飽 · 充電螢幕保護"</string>
+    <string name="standby_intro" formatted="false">"將手機橫放，留一盞安靜的充電儀表。\n\n大時鐘與電池參數同屏顯示，支援有線與無線接電。顯示期間約每10秒讀取參數，系統事件可額外更新；不自動開啟持續監測或累計Wh。輕觸顯示控制，可切換錶盤或夜間低亮配色；拔電後退出。\n\n這是低亮顯示頁面，並非系統硬體息屏顯示。螢幕仍會耗電；內容輕微位移以減少固定停留，無法保證避免烙印。\n\n自動進入有兩種方式：App前景橫向接電時進入；或在系統螢幕保護設定選擇電飽飽並設定充電時啟動。入口、時機與橫向支援由系統決定；按電源鍵通常不會直接啟動。"</string>
+    <string name="standby_enter" formatted="false">"進入待機"</string>
+    <string name="standby_system" formatted="false">"設定充電螢幕保護"</string>
+    <string name="standby_auto" formatted="false">"前景橫向自動進入"</string>
+    <string name="standby_auto_hint" formatted="false">"開啟後立即生效，僅在電飽飽前景接電時觸發"</string>
+    <string name="standby_no_settings" formatted="false">"系統未開放螢幕保護設定，請使用「進入待機」。"</string>
+    <string name="standby_night" formatted="false">"夜間"</string>
+    <string name="standby_day" formatted="false">"日間"</string>
+    <string name="standby_clock" formatted="false">"錶盤"</string>
+    <string name="standby_exit" formatted="false">"退出待機"</string>
+    <string name="standby_updated" formatted="false">"讀數更新"</string>
+    <string name="standby_touch_hint" formatted="false">"輕觸顯示控制"</string>
+</resources>

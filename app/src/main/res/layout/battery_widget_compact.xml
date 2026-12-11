@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingLeft="12dp" android:paddingRight="12dp" android:paddingTop="6dp" android:paddingBottom="10dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:baselineAligned="false">
+        <ImageView android:id="@+id/widget_gauge" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:src="@drawable/widget_gauge_idle" android:scaleType="fitCenter" android:contentDescription="@string/widget_gauge_accessibility"/>
+        <!-- With column C=(availableWidth-2*5dp)/3, this region is 2*C+5dp.
+             Its two cards share the same column edges as the two buttons below. -->
+        <LinearLayout android:layout_width="5dp" android:layout_weight="2" android:layout_height="match_parent" android:layout_marginLeft="5dp" android:orientation="vertical">
+            <LinearLayout android:id="@+id/widget_header" android:layout_width="match_parent" android:layout_height="14dp" android:paddingRight="12dp" android:gravity="center_vertical" android:baselineAligned="false">
+                <TextView android:id="@+id/widget_status" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical" android:text="@string/widget_loading" android:textColor="#E9FFF1" android:textSize="12sp" android:textStyle="bold" android:includeFontPadding="false" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="12sp"/>
+                <TextView android:id="@+id/widget_updated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="@string/refresh_hint" android:textColor="#789783" android:textSize="7sp" android:includeFontPadding="false" android:maxLines="1"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="2dp" android:baselineAligned="false">
+                <LinearLayout android:id="@+id/widget_card1" style="@style/CompactMetricCard">
+                    <TextView android:id="@+id/widget_label1" style="@style/CompactMetricLabel" android:text="@string/metric_voltage"/>
+                    <TextView android:id="@+id/widget_metric1" style="@style/CompactMetricValue" android:text="—"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/widget_card2" style="@style/CompactMetricCard" android:layout_marginLeft="5dp">
+                    <TextView android:id="@+id/widget_label2" style="@style/CompactMetricLabel" android:text="@string/metric_current"/>
+                    <TextView android:id="@+id/widget_metric2" style="@style/CompactMetricValue" android:text="—"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="2dp" android:baselineAligned="false">
+                <LinearLayout android:id="@+id/widget_card3" style="@style/CompactMetricCard">
+                    <TextView android:id="@+id/widget_label3" style="@style/CompactMetricLabel" android:text="@string/metric_power"/>
+                    <TextView android:id="@+id/widget_metric3" style="@style/CompactMetricValue" android:textColor="#45FFA5" android:text="—"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/widget_card4" style="@style/CompactMetricCard" android:layout_marginLeft="5dp">
+                    <TextView android:id="@+id/widget_label4" style="@style/CompactMetricLabel" android:text="@string/metric_temp"/>
+                    <TextView android:id="@+id/widget_metric4" style="@style/CompactMetricValue" android:text="—"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="4dp" android:baselineAligned="false">
+        <LinearLayout android:id="@+id/widget_refresh" style="@style/CompactAction" android:contentDescription="@string/widget_refresh_accessibility">
+            <ImageView style="@style/CompactActionIcon" android:src="@drawable/ic_refresh"/>
+            <TextView android:id="@+id/widget_refresh_label" style="@style/CompactActionLabel" android:text="@string/refresh_short"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_switch" style="@style/CompactAction" android:layout_marginLeft="5dp" android:contentDescription="@string/widget_switch_accessibility">
+            <ImageView style="@style/CompactActionIcon" android:src="@drawable/ic_parameters"/>
+            <TextView android:id="@+id/widget_switch_label" style="@style/CompactActionLabel" android:text="@string/switch_metrics"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_monitor" style="@style/CompactAction" android:layout_marginLeft="5dp" android:contentDescription="@string/widget_alert_accessibility">
+            <ImageView android:id="@+id/widget_monitor_icon" style="@style/CompactActionIcon" android:src="@drawable/ic_bell"/>
+            <TextView android:id="@+id/widget_monitor_label" style="@style/CompactActionLabel" android:text="@string/charge_alert" android:textColor="#A3B4AA"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

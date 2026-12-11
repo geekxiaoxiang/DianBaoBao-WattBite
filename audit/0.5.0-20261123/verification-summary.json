@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-23",
+  "version": "0.5.0",
+  "apkSha256": "3DCA0FE1FBDDA4AB47DF97B692AFF2BA99E2F735D3BAB68AB284782D380DB187",
+  "productSourceModified": false,
+  "publishedApkModified": false,
+  "productionJavaFiles": 11,
+  "inventoryFiles": 60,
+  "dexClassDefinitions": 46,
+  "comparedResourceEntries": 22,
+  "rebuiltDexIdentical": true,
+  "rebuiltResourcesIdentical": true,
+  "batteryMathChecks": "passed",
+  "chargingCapabilityChecks": "passed",
+  "localizationChecks": "194 strings passed",
+  "securityBehaviorTests": "Robolectric SDK34, OK (3 tests)",
+  "crossZeroProbe": {
+    "previousWatts": -10,
+    "currentWatts": 10,
+    "elapsedMs": 60000,
+    "implementationWh": 0.08333333333333333,
+    "positiveAreaAssumingLinearSignalWh": 0.041666666666666664,
+    "physicalWaveformMeasured": false
+  },
+  "observedFindings": [
+    "S-01: exported MainActivity accepts start_alert/start_monitor extras; preference side effect reproduced in framework test; not a real-device cross-app penetration test",
+    "A-01: clamped-endpoint trapezoidal energy may overestimate positive energy across a sign transition under a linear signal assumption"
+  ],
+  "notPerformed": ["physical-device packet capture", "hardware metrology calibration", "independent third-party certification", "full binary supply-chain audit"],
+  "externalUploadPerformed": false
+}

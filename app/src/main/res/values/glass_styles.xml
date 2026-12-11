@@ -1,0 +1,20 @@
+<resources>
+    <style name="GlassSheetTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">0dp</item>
+        <item name="android:windowMinWidthMinor">0dp</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.34</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowAnimationStyle">@style/GlassSheetAnimation</item>
+        <item name="android:colorAccent">#45FFA5</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="GlassSheetAnimation">
+        <item name="android:windowEnterAnimation">@anim/glass_sheet_enter</item>
+        <item name="android:windowExitAnimation">@anim/glass_sheet_exit</item>
+    </style>
+</resources>

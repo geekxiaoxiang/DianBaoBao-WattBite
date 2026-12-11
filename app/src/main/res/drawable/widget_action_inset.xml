@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep a 48dp click target while drawing a shorter 40dp button. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/widget_button" android:insetTop="4dp" android:insetBottom="4dp"/>

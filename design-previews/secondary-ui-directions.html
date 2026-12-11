@@ -1,0 +1,203 @@
+<div id="dbb-secondary-directions">
+  <style>
+    #dbb-secondary-directions .dbb-stage {display:flex;justify-content:center;align-items:flex-start;min-height:676px;padding:16px 0 20px;box-sizing:border-box}
+    #dbb-secondary-directions .dbb-phone {--dbb-bg:#090f0c;--dbb-panel:#13251b;--dbb-card:#1d3024;--dbb-ink:#f0fff6;--dbb-muted:#a1b7a8;--dbb-accent:#45ffa5;--dbb-radius:30px;--dbb-dim:.56;position:relative;width:360px;max-width:100%;height:640px;overflow:hidden;border-radius:36px;background:var(--dbb-bg);color:var(--dbb-ink);border:1px solid #3b5143;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;box-shadow:0 14px 40px #0003;isolation:isolate}
+    #dbb-secondary-directions .dbb-phone * {box-sizing:border-box}
+    #dbb-secondary-directions .dbb-phone button {font:inherit;color:inherit;cursor:inherit}
+    #dbb-secondary-directions .dbb-phone button:focus-visible,#dbb-secondary-directions .dbb-phone input:focus-visible {outline:2px solid var(--dbb-accent);outline-offset:3px}
+    #dbb-secondary-directions .dbb-statusbar {display:flex;justify-content:space-between;padding:17px 24px 0;font-size:12px;font-weight:500}
+    #dbb-secondary-directions .dbb-page {padding:22px}
+    #dbb-secondary-directions .dbb-eyebrow {font-size:10px;letter-spacing:3px;color:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-brand {font-size:30px;font-weight:600;margin:6px 0 4px;letter-spacing:1px}
+    #dbb-secondary-directions .dbb-tagline {color:var(--dbb-muted);font-size:13px;margin-bottom:17px}
+    #dbb-secondary-directions .dbb-hero {padding:16px;border:1px solid #2e4a38;border-radius:25px;background:#102018}
+    #dbb-secondary-directions .dbb-charging {display:flex;gap:7px;align-items:center;font-size:12px;font-weight:500}
+    #dbb-secondary-directions .dbb-charging i {color:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-data {display:flex;gap:24px;align-items:center;margin-top:15px}
+    #dbb-secondary-directions .dbb-gauge {height:98px;width:98px;flex-shrink:0;border-radius:50%;background:conic-gradient(var(--dbb-accent) 0deg 270deg,#234631 270deg 360deg);display:grid;place-items:center}
+    #dbb-secondary-directions .dbb-gauge-inner {background:#102018;border-radius:50%;width:86px;height:86px;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:300}
+    #dbb-secondary-directions .dbb-gauge-inner small {font-size:13px;padding-top:13px}
+    #dbb-secondary-directions .dbb-readings {display:grid;gap:6px;font-size:12px;color:var(--dbb-muted)}
+    #dbb-secondary-directions .dbb-readings strong {color:var(--dbb-ink);font-size:18px;font-weight:500;margin-left:8px}
+    #dbb-secondary-directions .dbb-readings .dbb-watts {color:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-settings {display:grid;gap:8px;margin-top:16px}
+    #dbb-secondary-directions .dbb-open {display:flex;align-items:center;gap:12px;border:0;border-radius:16px;background:#192a1f;padding:14px 16px;text-align:left;width:100%;min-height:48px}
+    #dbb-secondary-directions .dbb-open i {color:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-open span:last-child {margin-left:auto;color:var(--dbb-muted)}
+    #dbb-secondary-directions .dbb-home {position:absolute;width:110px;height:4px;border-radius:3px;background:#d5e1d9;bottom:9px;left:50%;transform:translateX(-50%);z-index:4;pointer-events:none}
+    #dbb-secondary-directions .dbb-shade {position:absolute;inset:0;z-index:2;background:rgba(0,0,0,var(--dbb-dim));border:0;width:100%;height:100%;padding:0}
+    #dbb-secondary-directions .dbb-panel {position:absolute;z-index:3;inset:auto 0 0;padding:10px 20px 28px;border-radius:var(--dbb-radius) var(--dbb-radius) 0 0;background:var(--dbb-panel);box-shadow:0 -10px 35px #0004;transform:translateY(0);transition:transform .25s ease,opacity .2s ease}
+    #dbb-secondary-directions .dbb-panel[hidden],#dbb-secondary-directions .dbb-shade[hidden] {display:none}
+    #dbb-secondary-directions .dbb-grabber {height:4px;width:32px;border-radius:5px;background:#829a8b66;margin:0 auto 19px}
+    #dbb-secondary-directions .dbb-panelhead {display:flex;align-items:center;min-height:38px;gap:8px}
+    #dbb-secondary-directions .dbb-panel-title {font-size:23px;font-weight:600;letter-spacing:.2px;margin:0;flex:1}
+    #dbb-secondary-directions .dbb-top-action {display:none;background:none;border:0;padding:8px 0;color:var(--dbb-accent)!important;min-height:44px}
+    #dbb-secondary-directions .dbb-close {display:grid;place-items:center;background:#2d4235;border:0;border-radius:50%;min-width:32px;height:32px}
+    #dbb-secondary-directions .dbb-subtitle {font-size:12px;color:var(--dbb-muted);margin:4px 0 18px}
+    #dbb-secondary-directions .dbb-options {display:grid;gap:8px}
+    #dbb-secondary-directions .dbb-choice {display:flex;align-items:center;gap:12px;min-height:57px;padding:10px 14px;border-radius:16px;background:var(--dbb-card);border:1px solid transparent}
+    #dbb-secondary-directions .dbb-choice:has(input:checked) {background:#213e2c;border-color:#45ffa553}
+    #dbb-secondary-directions .dbb-choice input {appearance:none;flex-shrink:0;width:21px;height:21px;border-radius:50%;border:1.5px solid #789582;margin:0;order:3;margin-left:auto;display:grid;place-items:center}
+    #dbb-secondary-directions .dbb-choice input:checked {background:var(--dbb-accent);border-color:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-choice input:checked:after {content:'✓';font-size:14px;font-weight:700;color:#0c2316}
+    #dbb-secondary-directions .dbb-choice strong {font-size:20px;font-weight:500;min-width:54px}
+    #dbb-secondary-directions .dbb-choice-copy {font-size:13px;color:#d8e7dc}
+    #dbb-secondary-directions .dbb-choice.dbb-off strong {font-size:14px;min-width:0}
+    #dbb-secondary-directions .dbb-choice.dbb-off {min-height:48px}
+    #dbb-secondary-directions .dbb-footnote {font-size:11px;color:var(--dbb-muted);margin:12px 1px 17px}
+    #dbb-secondary-directions .dbb-save {border:0;background:var(--dbb-accent);color:#092014!important;border-radius:15px;min-height:48px;width:100%;font-weight:600!important}
+    #dbb-secondary-directions .dbb-unit-card {padding:16px;border-radius:18px;background:var(--dbb-card)}
+    #dbb-secondary-directions .dbb-field-label {font-size:14px;font-weight:500}
+    #dbb-secondary-directions .dbb-field-hint {font-size:12px;color:var(--dbb-muted);margin-top:5px}
+    #dbb-secondary-directions .dbb-unit-picker {display:flex;border-radius:12px;background:#0b1b12;padding:4px;margin-top:13px;gap:3px}
+    #dbb-secondary-directions .dbb-unit {display:flex;justify-content:center;align-items:center;min-height:40px;flex:1;border-radius:9px;font-size:14px;gap:5px}
+    #dbb-secondary-directions .dbb-unit {position:relative}
+    #dbb-secondary-directions .dbb-unit input {position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%}
+    #dbb-secondary-directions .dbb-unit:has(input:focus-visible) {outline:2px solid var(--dbb-accent);outline-offset:2px}
+    #dbb-secondary-directions .dbb-unit:has(input:checked) {background:#36523f}
+    #dbb-secondary-directions .dbb-switch-card {display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--dbb-card);padding:16px;margin-top:10px;border-radius:18px}
+    #dbb-secondary-directions .dbb-switch {appearance:none;position:relative;flex-shrink:0;width:45px;height:27px;margin:0;border-radius:20px;background:#506155}
+    #dbb-secondary-directions .dbb-switch:before {content:'';position:absolute;left:3px;top:3px;width:21px;height:21px;border-radius:50%;background:#f0fff6;transition:transform .18s ease}
+    #dbb-secondary-directions .dbb-switch:checked {background:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-switch:checked:before {transform:translateX(18px)}
+    #dbb-secondary-directions .dbb-reset {background:none;border:0;color:var(--dbb-accent)!important;padding:10px 0;margin-top:8px;font-size:12px!important;min-height:40px}
+    #dbb-secondary-directions .dbb-toast {position:absolute;z-index:5;bottom:65px;left:24px;right:24px;text-align:center;background:#2d4637;padding:12px;border-radius:16px;color:var(--dbb-ink);font-size:13px;box-shadow:0 6px 20px #0004}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] {--dbb-panel:#202e27;--dbb-card:#2d3b32}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-shade {backdrop-filter:blur(5px)}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-panel {left:10px;right:10px;bottom:19px;border-radius:var(--dbb-radius);padding:10px 17px 23px;border:1px solid #6b8d783d;box-shadow:0 12px 45px #0008}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-grabber {margin-bottom:7px}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-panel-title {font-size:17px;text-align:center;letter-spacing:0}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-top-action {display:block;font-size:13px}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-close,#dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-save {display:none}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-subtitle {text-align:center;margin-bottom:18px}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-options {gap:0;background:var(--dbb-card);border-radius:20px;overflow:hidden}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-choice {border:0;border-radius:0;background:transparent;min-height:58px;padding:11px 16px}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-choice+.dbb-choice {border-top:1px solid #91b39d21}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-choice:has(input:checked) {background:#49755824}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-choice input {border:0;background:none}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-choice input:checked:after {font-size:18px;color:var(--dbb-accent)}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-choice strong {font-size:17px}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-footnote {margin:14px 3px 0}
+    #dbb-secondary-directions .dbb-phone[data-look="glass"] .dbb-unit-picker {background:#14221a}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] {--dbb-panel:#0e1812;--dbb-card:#17261d}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-panel {left:17px;right:17px;bottom:auto;top:50%;transform:translateY(-50%);border:1px solid #45ffa53b;border-radius:var(--dbb-radius);padding:23px 18px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-grabber {display:none}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-panel-title {font-size:20px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-panel-title:before {content:'';display:inline-block;height:15px;width:3px;margin-right:9px;background:var(--dbb-accent);border-radius:2px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-options {grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice {position:relative;display:flex;flex-direction:column;gap:6px;padding:17px 2px 12px;border-radius:11px;min-height:102px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice strong {min-width:0;font-size:24px;font-family:ui-monospace,'Cascadia Mono',monospace}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-options {grid-template-columns:repeat(3,minmax(0,1fr))}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice {flex-direction:column;justify-content:center;gap:5px;min-width:0}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice strong {font-size:24px;min-width:0}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice-copy {font-size:11px;white-space:nowrap}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice input {position:absolute;right:5px;top:5px;width:14px;height:14px;margin:0;border-width:1px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice input:checked:after {font-size:10px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-panel {top:50%;bottom:auto;left:16px;right:16px;transform:translateY(-50%);border-radius:var(--dbb-radius);padding:20px;border:1px solid #45ffa52d}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-grabber {display:none}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-off {grid-column:1/-1;flex-direction:row;justify-content:center;min-height:44px;padding:10px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-off strong {font-size:13px;font-weight:400}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-off input {position:static;width:18px;height:18px;margin-left:8px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-save {border-radius:11px}
+    #dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-unit-card,#dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-switch-card {border-radius:11px}
+    #dbb-secondary-directions .dbb-phone [hidden] {display:none!important}
+    #dbb-secondary-directions .dbb-global-controls {margin-bottom:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    #dbb-secondary-directions .dbb-global-controls .form-select {width:auto}
+    @media(max-width:380px){#dbb-secondary-directions .dbb-stage {min-height:676px}#dbb-secondary-directions .dbb-panel {padding-left:16px;padding-right:16px}#dbb-secondary-directions .dbb-choice-copy {font-size:12px}#dbb-secondary-directions .dbb-phone[data-look="console"] .dbb-choice-copy {font-size:11px}}
+    @media(prefers-reduced-motion:reduce){#dbb-secondary-directions .dbb-panel,#dbb-secondary-directions .dbb-switch:before {transition:none}}
+  </style>
+  <div class="dbb-global-controls">
+    <label class="form-label" for="dbb-scene-choice">展示内容</label>
+    <select class="form-select" id="dbb-scene-choice"><option value="alert">充电提醒</option><option value="adapter">电流读取适配</option></select>
+  </div>
+  <div class="viz-carousel viz-dotted-background" aria-label="电饱饱二级界面设计方向" data-previous-label="上一个方向" data-next-label="下一个方向">
+    <section data-variant="松绿底部面板 · 推荐" aria-label="松绿底部面板设计"><div class="dbb-stage" data-stage="pine"></div></section>
+    <section data-variant="苹果轻玻璃" aria-label="苹果轻玻璃设计" hidden><div class="dbb-stage" data-stage="glass"></div></section>
+    <section data-variant="科技控制台" aria-label="科技控制台设计" hidden><div class="dbb-stage" data-stage="console"></div></section>
+  </div>
+  <template id="dbb-phone-template">
+    <div class="dbb-phone">
+      <div class="dbb-statusbar"><span>20:41</span><span>5G　75%</span></div>
+      <div class="dbb-page">
+        <div class="dbb-eyebrow">BATTERY STUDIO</div><div class="dbb-brand">电饱饱</div><div class="dbb-tagline">给手机喂点电，把参数看明白。</div>
+        <div class="dbb-hero"><div class="dbb-charging"><i data-lucide="zap" aria-hidden="true"></i><span>正在充电　超级快充</span></div><div class="dbb-data"><div class="dbb-gauge" role="img" aria-label="示例电量百分之七十五"><div class="dbb-gauge-inner">75<small>%</small></div></div><div class="dbb-readings"><div>电压<strong>4.33 V</strong></div><div>功率<strong class="dbb-watts">35.38 W</strong></div></div></div></div>
+        <div class="dbb-settings"><button type="button" class="dbb-open cursor-interaction" data-open="alert"><i data-lucide="bell" aria-hidden="true"></i><span>充电提醒</span><span>›</span></button><button type="button" class="dbb-open cursor-interaction" data-open="adapter"><i data-lucide="sliders-horizontal" aria-hidden="true"></i><span>电流读取适配</span><span>›</span></button></div>
+      </div>
+      <button class="dbb-shade cursor-interaction" type="button" aria-label="取消并关闭面板"></button>
+      <div class="dbb-panel" role="dialog" aria-label="充电提醒设置" aria-modal="false">
+        <div class="dbb-grabber" aria-hidden="true"></div>
+        <div class="dbb-panelhead"><button class="dbb-top-action dbb-cancel-top cursor-interaction" type="button">取消</button><h3 class="dbb-panel-title">充电提醒</h3><button class="dbb-top-action dbb-save-top cursor-interaction" type="button">完成</button><button class="dbb-close cursor-interaction" type="button" aria-label="取消并关闭"><i data-lucide="x" aria-hidden="true"></i></button></div>
+        <div class="dbb-subtitle">给手机留一点刚刚好的饱。</div>
+        <div data-content="alert">
+          <div class="dbb-options" role="group" aria-label="提醒目标电量">
+            <label class="dbb-choice cursor-interaction"><strong>80%</strong><span class="dbb-choice-copy">吃到八分饱</span><input type="radio" value="80" aria-label="百分之八十提醒" checked></label>
+            <label class="dbb-choice cursor-interaction"><strong>90%</strong><span class="dbb-choice-copy">再来一小口</span><input type="radio" value="90" aria-label="百分之九十提醒"></label>
+            <label class="dbb-choice cursor-interaction"><strong>100%</strong><span class="dbb-choice-copy">电力满满</span><input type="radio" value="100" aria-label="百分之百提醒"></label>
+            <label class="dbb-choice dbb-off cursor-interaction"><strong>关闭提醒</strong><input type="radio" value="off" aria-label="关闭提醒"></label>
+          </div>
+          <div class="dbb-footnote">到量时提醒，不会停止充电。需开启持续监测。</div>
+        </div>
+        <div data-content="adapter" hidden>
+          <div class="dbb-unit-card"><div class="dbb-field-label">设备原始电流单位</div><div class="dbb-field-hint">默认使用安卓标准 μA。</div><div class="dbb-unit-picker"><label class="dbb-unit cursor-interaction"><input type="radio" data-unit="ua" value="ua" checked>μA</label><label class="dbb-unit cursor-interaction"><input type="radio" data-unit="ma" value="ma">mA</label></div></div>
+          <label class="dbb-switch-card cursor-interaction"><span><span class="dbb-field-label">反转电流方向</span><span class="dbb-field-hint" style="display:block">修正充入与放电的正负号</span></span><input class="dbb-switch cursor-interaction" type="checkbox" role="switch" aria-label="反转电流方向" checked></label>
+          <button class="dbb-reset cursor-interaction" type="button">恢复标准设置</button>
+          <div class="dbb-footnote">仅在读数明显异常，并确认设备差异后修改。</div>
+        </div>
+        <button class="dbb-save cursor-interaction" type="button">保存提醒</button>
+      </div>
+      <div class="dbb-toast" role="status" aria-live="polite" hidden></div><div class="dbb-home" aria-hidden="true"></div>
+    </div>
+  </template>
+  <script>
+    (()=>{
+      const root=document.getElementById('dbb-secondary-directions');
+      const template=root.querySelector('#dbb-phone-template');
+      const selector=root.querySelector('#dbb-scene-choice');
+      const views=[];
+      let scene='alert';
+      function remember(){
+        const values=Object.fromEntries(views.map(v=>[v.look,{target:v.target,unit:v.unit,reverse:v.reverse}]));
+        if(window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{preview:'电饱饱二级界面方向',scene},privateContent:{scene,values}}).catch(()=>{});
+      }
+      function render(v){
+        v.phone.style.setProperty('--dbb-radius',v.radius+'px');
+        v.phone.style.setProperty('--dbb-dim',String(v.dim));
+        v.panel.hidden=!v.open;v.shade.hidden=!v.open;
+        v.panel.setAttribute('aria-label',scene==='alert'?'充电提醒设置':'电流读取适配设置');
+        v.phone.querySelector('.dbb-panel-title').textContent=scene==='alert'?'充电提醒':'读数适配';
+        v.phone.querySelector('.dbb-subtitle').textContent=scene==='alert'?'给手机留一点刚刚好的饱。':'让读数和你的手机对上号。';
+        v.phone.querySelectorAll('[data-content]').forEach(el=>el.hidden=el.dataset.content!==scene);
+        v.phone.querySelector('.dbb-save').textContent=scene==='alert'?'保存提醒':'保存设置';
+        v.phone.querySelectorAll('.dbb-choice input').forEach(el=>el.checked=el.value===v.target);
+        v.phone.querySelectorAll('[data-unit]').forEach(el=>el.checked=el.value===v.unit);
+        v.phone.querySelector('.dbb-switch').checked=v.reverse;
+      }
+      function close(v,save){
+        if(save)v.saved={target:v.target,unit:v.unit,reverse:v.reverse};
+        else Object.assign(v,v.saved);
+        v.open=false;render(v);
+        if(save){v.toast.textContent='已保存 · 交互示意';v.toast.hidden=false;clearTimeout(v.timer);v.timer=setTimeout(()=>v.toast.hidden=true,1800);}
+        remember();
+      }
+      root.querySelectorAll('[data-stage]').forEach(stage=>{
+        const phone=template.content.firstElementChild.cloneNode(true);stage.append(phone);
+        const look=stage.dataset.stage;phone.dataset.look=look;
+        const v={look,phone,panel:phone.querySelector('.dbb-panel'),shade:phone.querySelector('.dbb-shade'),toast:phone.querySelector('.dbb-toast'),target:'80',unit:'ua',reverse:true,open:true,radius:look==='console'?20:30,dim:.56,timer:null,saved:{target:'80',unit:'ua',reverse:true}};
+        phone.querySelectorAll('.dbb-choice input').forEach(input=>{input.name='dbb-alert-'+look;input.addEventListener('change',()=>{v.target=input.value;render(v);remember();});});
+        phone.querySelectorAll('[data-unit]').forEach(input=>{input.name='dbb-unit-'+look;input.addEventListener('change',()=>{v.unit=input.value;render(v);remember();});});
+        phone.querySelector('.dbb-switch').addEventListener('change',e=>{v.reverse=e.target.checked;remember();});
+        phone.querySelector('.dbb-reset').addEventListener('click',()=>{v.unit='ua';v.reverse=false;render(v);remember();});
+        phone.querySelectorAll('.dbb-close,.dbb-cancel-top,.dbb-shade').forEach(button=>button.addEventListener('click',()=>close(v,false)));
+        phone.querySelectorAll('.dbb-save,.dbb-save-top').forEach(button=>button.addEventListener('click',()=>close(v,true)));
+        phone.querySelectorAll('[data-open]').forEach(button=>button.addEventListener('click',()=>{scene=button.dataset.open;selector.value=scene;views.forEach(other=>{other.open=true;render(other);});remember();}));
+        views.push(v);render(v);
+        if(globalThis.Tweak){const tweak=new Tweak({container:v.panel,onChange:()=>render(v)});tweak.addSlider(v,'radius',{label:'面板圆角',min:12,max:36,step:2,unit:'px'});tweak.addSlider(v,'dim',{label:'背景遮罩',min:.3,max:.75,step:.05});}
+      });
+      function restore(snapshot){const saved=snapshot?.privateContent;if(!saved)return;if(['alert','adapter'].includes(saved.scene))scene=saved.scene;selector.value=scene;views.forEach(v=>{const item=saved.values?.[v.look];if(item){if(['80','90','100','off'].includes(item.target))v.target=item.target;if(['ua','ma'].includes(item.unit))v.unit=item.unit;if(typeof item.reverse==='boolean')v.reverse=item.reverse;v.saved={target:v.target,unit:v.unit,reverse:v.reverse};}render(v);});}
+      restore(window.openai?.widgetState);
+      selector.addEventListener('change',()=>{scene=selector.value;views.forEach(v=>{v.open=true;v.toast.hidden=true;render(v);});remember();});
+      window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState);});
+      if(globalThis.lucide)lucide.createIcons({attrs:{width:17,height:17}});
+    })();
+  </script>
+</div>

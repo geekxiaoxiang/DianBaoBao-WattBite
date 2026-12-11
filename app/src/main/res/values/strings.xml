@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">"电饱饱"</string>
+    <string name="widget_description" formatted="false">"A compact 4×2 battery widget. Refresh readings, switch metrics and toggle charge alerts. Alerts do not stop charging."</string>
+    <string name="not_provided" formatted="false">"Not available"</string>
+    <string name="state_full" formatted="false">"Fully charged"</string>
+    <string name="state_charging" formatted="false">"Charging"</string>
+    <string name="state_waiting" formatted="false">"Plugged in · Not charging"</string>
+    <string name="state_battery" formatted="false">"On battery"</string>
+    <string name="state_unknown" formatted="false">"Battery status unknown"</string>
+    <string name="source_charger" formatted="false">"Charger"</string>
+    <string name="source_wireless" formatted="false">"Wireless"</string>
+    <string name="source_none" formatted="false">"Unplugged"</string>
+    <string name="source_external" formatted="false">"External"</string>
+    <string name="full_message" formatted="false">"All charged up"</string>
+    <string name="wait_resume" formatted="false">"Waiting for charging to resume"</string>
+    <string name="feed_message" formatted="false">"Ready for a little recharge"</string>
+    <string name="eta_unavailable" formatted="false">"Charge time unavailable"</string>
+    <string name="health_good" formatted="false">"Normal"</string>
+    <string name="health_hot" formatted="false">"Overheating"</string>
+    <string name="health_cold" formatted="false">"Cold"</string>
+    <string name="health_dead" formatted="false">"Battery issue"</string>
+    <string name="health_voltage" formatted="false">"Overvoltage"</string>
+    <string name="health_failure" formatted="false">"Fault"</string>
+    <string name="monitor_error" formatted="false">"Monitoring could not start. Open DianBaoBao and try again."</string>
+    <string name="alert_error" formatted="false">"Alert monitoring could not start. Open DianBaoBao and try again."</string>
+    <string name="allow_alert_error" formatted="false">"Allow alert notifications and try again."</string>
+    <string name="widget_full" formatted="false">"Full"</string>
+    <string name="widget_plugged" formatted="false">"Plugged in"</string>
+    <string name="widget_loading" formatted="false">"Reading battery"</string>
+    <string name="mode_note" formatted="false">". Driver protocol first; otherwise an app-defined battery net-power band. Open DianBaoBao for details."</string>
+    <string name="battery_prefix" formatted="false">"Battery "</string>
+    <string name="unknown" formatted="false">"Unknown"</string>
+    <string name="open_suffix" formatted="false">", tap to open DianBaoBao"</string>
+    <string name="metric_temp" formatted="false">"Temp"</string>
+    <string name="metric_voltage" formatted="false">"Voltage"</string>
+    <string name="metric_source" formatted="false">"Source"</string>
+    <string name="metric_current" formatted="false">"Current"</string>
+    <string name="metric_health" formatted="false">"Health"</string>
+    <string name="metric_power" formatted="false">"Power≈"</string>
+    <string name="metric_charge" formatted="false">"Charge"</string>
+    <string name="health_prefix" formatted="false">"System reports "</string>
+    <string name="retry_app" formatted="false">"Open app"</string>
+    <string name="updated_suffix" formatted="false">" updated, "</string>
+    <string name="monitor_running" formatted="false">"Monitoring"</string>
+    <string name="manual_mode" formatted="false">"Event / manual refresh"</string>
+    <string name="switch_metrics" formatted="false">"Metrics"</string>
+    <string name="alert_suffix" formatted="false">"% alert"</string>
+    <string name="charge_alert" formatted="false">"Alert"</string>
+    <string name="off" formatted="false">"Off"</string>
+    <string name="on" formatted="false">"On"</string>
+    <string name="alert_accessibility_suffix" formatted="false">"% battery alert; notification only, does not control charging"</string>
+    <string name="not_provided_short" formatted="false">"N/A"</string>
+    <string name="mode_slow" formatted="false">"Slow"</string>
+    <string name="mode_fast" formatted="false">"Fast"</string>
+    <string name="mode_super" formatted="false">"Super fast"</string>
+    <string name="mode_unknown" formatted="false">"Mode unknown"</string>
+    <string name="protocol_prefix" formatted="false">"Protocol hint: "</string>
+    <string name="protocol_unavailable" formatted="false">"No readable protocol nodes are exposed.\nAn ordinary app cannot guarantee access to the full PD/PPS/QC/Xiaomi handshake."</string>
+    <string name="protocol_caution" formatted="false">"\nDriver hints only, not a full handshake record. Numeric charge types require device validation and are not mapped to charge modes."</string>
+    <string name="protocol_ambiguous" formatted="false">"Active type not identified (raw value retained)"</string>
+    <string name="protocol_pd" formatted="false">"USB PD (PPS unspecified)"</string>
+    <string name="protocol_qc" formatted="false">"HVDCP / QC hint"</string>
+    <string name="protocol_qc3" formatted="false">"HVDCP 3 / QC 3 hint"</string>
+    <string name="protocol_dcp" formatted="false">"USB DCP (not a complete fast-charge protocol)"</string>
+    <string name="protocol_type_c" formatted="false">"USB Type-C (PD/PPS unspecified)"</string>
+    <string name="protocol_unmapped" formatted="false">"Unmapped driver value"</string>
+    <string name="gauge_full" formatted="false">"Fully charged"</string>
+    <string name="gauge_fed" formatted="false">"Ready to go"</string>
+    <string name="gauge_eta" formatted="false">"Time to full"</string>
+    <string name="system_unavailable" formatted="false">"Not available"</string>
+    <string name="tagline" formatted="false">"Charge café"</string>
+    <string name="intro" formatted="false">"A little recharge. A clearer picture."</string>
+    <string name="reading" formatted="false">"Reading battery…"</string>
+    <string name="voltage" formatted="false">"Voltage"</string>
+    <string name="current" formatted="false">"Current"</string>
+    <string name="power" formatted="false">"Power≈"</string>
+    <string name="temperature" formatted="false">"Temp"</string>
+    <string name="power_note" formatted="false">"Net power ≈ battery voltage × net current, not charger input power.\nPositive means power entering the battery; negative means battery use."</string>
+    <string name="start_monitor" formatted="false">"Start monitoring"</string>
+    <string name="refresh_action" formatted="false">"↻ Refresh"</string>
+    <string name="refresh_done" formatted="false">"Battery readings updated"</string>
+    <string name="desktop_title" formatted="false">"Bring it to your home screen"</string>
+    <string name="desktop_intro" formatted="false">"A compact 4×2 view of your battery.\nRefresh, switch metrics and toggle alerts on your home screen."</string>
+    <string name="add_widget" formatted="false">"＋ Add home screen widget"</string>
+    <string name="energy_title" formatted="false">"Energy sampled this session"</string>
+    <string name="energy_note" formatted="false">"Only sampled positive net battery energy is counted.\nGaps during pauses, process termination or long sleep are excluded. This is not a wall power meter."</string>
+    <string name="settings_title" formatted="false">"Settings"</string>
+    <string name="current_settings" formatted="false">"Current reading calibration"</string>
+    <string name="charging_details_action" formatted="false">"Charging mode &amp; protocol details"</string>
+    <string name="diagnostic_action" formatted="false">"Device details &amp; diagnostics"</string>
+    <string name="help_action" formatted="false">"Background settings &amp; help"</string>
+    <string name="footer" formatted="false">"DianBaoBao 0.6.0 · Local data · No ads\nNo internet, SMS, location or storage permissions"</string>
+    <string name="not_charging" formatted="false">"Not charging"</string>
+    <string name="pause_monitor" formatted="false">"Pause monitoring"</string>
+    <string name="update_separator" formatted="false">" updated · "</string>
+    <string name="widget_monitor_active" formatted="false">"Widget monitoring active"</string>
+    <string name="widget_manual" formatted="false">"Widget updates on delivered events or taps"</string>
+    <string name="monitor_retry" formatted="false">"Monitoring stopped; restart here"</string>
+    <string name="samples_empty" formatted="false">"Start monitoring to record samples for this session."</string>
+    <string name="samples_no_power" formatted="false">"No valid charging power samples yet\n"</string>
+    <string name="sample_energy_format" formatted="false">"Sampled net charge ≈ %.3f Wh\n"</string>
+    <string name="samples_format" formatted="false">"%d readings · Started %s%s"</string>
+    <string name="paused_suffix" formatted="false">" · Paused"</string>
+    <string name="alert_prefix" formatted="false">"Charge alert: "</string>
+    <string name="enabled" formatted="false">"Active"</string>
+    <string name="not_running" formatted="false">"Not running"</string>
+    <string name="notification_permission_title" formatted="false">"Allow DianBaoBao notifications"</string>
+    <string name="notification_permission_body" formatted="false">"Monitoring shows an ongoing status and alerts you at your chosen battery level. Allow notifications, or use manual widget refresh for now."</string>
+    <string name="continue_action" formatted="false">"Continue"</string>
+    <string name="manual_action" formatted="false">"Use manual refresh"</string>
+    <string name="enable_alert_title" formatted="false">"Enable charge alert notifications"</string>
+    <string name="enable_alert_body" formatted="false">"Allow app notifications and enable the Charge alerts notification category."</string>
+    <string name="open_settings" formatted="false">"Open app settings"</string>
+    <string name="monitor_only" formatted="false">"Monitor without alerts"</string>
+    <string name="cancel" formatted="false">"Cancel"</string>
+    <string name="monitor_failed_title" formatted="false">"Monitoring did not start"</string>
+    <string name="monitor_failed_body" formatted="false">"\nCheck background restrictions for DianBaoBao and try again."</string>
+    <string name="okay" formatted="false">"Got it"</string>
+    <string name="manual_allowed_title" formatted="false">"Manual refresh is still available"</string>
+    <string name="manual_allowed_body" formatted="false">"Widget refresh and metric switching still work. Allow notifications in system settings to use monitoring and alerts."</string>
+    <string name="pin_manual_title" formatted="false">"Add the widget manually"</string>
+    <string name="pin_manual_body" formatted="false">"Long-press an empty area of your home screen → Widgets → DianBaoBao.\n\nSome Xiaomi launchers list it under Android widgets. Long-press the added widget to resize it."</string>
+    <string name="alert_80" formatted="false">"80%: A little room to spare"</string>
+    <string name="alert_90" formatted="false">"90%: One more little bite"</string>
+    <string name="alert_100" formatted="false">"100%: All charged up"</string>
+    <string name="disable_alert" formatted="false">"Turn off alerts"</string>
+    <string name="alert_settings_title" formatted="false">"Charge alerts (monitoring required)"</string>
+    <string name="calibration_intro" formatted="false">"Android defaults: raw current is in μA; positive means current entering the battery. Change these settings only after confirming a device-specific difference."</string>
+    <string name="calibration_ma" formatted="false">"Device actually reports current in mA"</string>
+    <string name="calibration_reverse" formatted="false">"Reverse current direction"</string>
+    <string name="save" formatted="false">"Save"</string>
+    <string name="calibration_saved" formatted="false">"Saved. Restart monitoring to begin a new sampling session."</string>
+    <string name="calibration_reset" formatted="false">"Restore defaults"</string>
+    <string name="diagnostic_header" formatted="false">"DianBaoBao 0.6.0 diagnostics\n"</string>
+    <string name="diag_status" formatted="false">"\nStatus: "</string>
+    <string name="diag_source" formatted="false">"\nSource: "</string>
+    <string name="diag_level" formatted="false">"\nBattery: "</string>
+    <string name="diag_voltage" formatted="false">"%\nVoltage: "</string>
+    <string name="diag_raw_current" formatted="false">"\nRaw CURRENT_NOW: "</string>
+    <string name="unsupported" formatted="false">"Unsupported"</string>
+    <string name="diag_current" formatted="false">"\nConverted net current: "</string>
+    <string name="diag_average" formatted="false">"\nAverage net current: "</string>
+    <string name="diag_power" formatted="false">"\nEstimated net power: "</string>
+    <string name="diag_temp" formatted="false">"\nTemperature: "</string>
+    <string name="diag_counter" formatted="false">"\nRemaining charge counter: "</string>
+    <string name="diag_capacity_note" formatted="false">" (not design capacity)\nBattery health: "</string>
+    <string name="diag_ma" formatted="false">"\nmA conversion enabled: "</string>
+    <string name="diag_reverse" formatted="false">"\nDirection reversed: "</string>
+    <string name="diag_monitor" formatted="false">"\nMonitoring: "</string>
+    <string name="diag_eta" formatted="false">"\nSystem time to full (ms): "</string>
+    <string name="diagnostic_title" formatted="false">"Device diagnostics"</string>
+    <string name="copy" formatted="false">"Copy details"</string>
+    <string name="diagnostic_clip" formatted="false">"DianBaoBao diagnostics"</string>
+    <string name="copied" formatted="false">"Copied. You can share these details with the developer."</string>
+    <string name="cap_mode" formatted="false">"Charging mode: "</string>
+    <string name="cap_not_charging" formatted="false">"Not charging"</string>
+    <string name="cap_current" formatted="false">"\nSystem max_charging_current: "</string>
+    <string name="cap_voltage" formatted="false">"\nSystem max_charging_voltage: "</string>
+    <string name="cap_reported" formatted="false">"\nCurrent capability hint: "</string>
+    <string name="cap_peak" formatted="false">"\nHighest capability observed in this session: "</string>
+    <string name="cap_note" formatted="false">"\nThese are neither measured input power nor the rating printed on the charger. -1 means unavailable."</string>
+    <string name="cap_explanation" formatted="false">"\n\nDisplay the active protocol exposed by the driver first, such as USB PD PPS, USB PD or QC. Read-only driver hints are not a verified handshake. USB SDP/DCP/CDP/Type-C are port types, retained in details without overriding the power band. Unmapped numeric types are not guessed; a supported-type list is used only when an active entry is explicitly marked.\n\nWithout a recognizable protocol, use current battery net power: 0–10W inclusive is Slow; above 10W through 25W inclusive is Fast; above 25W is Super fast. These are app-defined bands, not a universal standard or the charger nameplate rating. If both protocol and valid net power are unavailable, show Mode unknown.\n\nPower bands change with net power and do not infer maximum charger capability. System limits and the highest capability hint remain diagnostic information, not the fallback display basis.\n\nAutomatic protocol reads run on a worker, at most about once per 15 seconds during continuous observation. They do not start monitoring. An observed unplug, source change or observation gap over 90 seconds clears the cache. Unobserved rapid reconnects cannot be reconstructed reliably.\n\n"</string>
+    <string name="charging_details_title" formatted="false">"Charging mode &amp; protocol"</string>
+    <string name="protocol_reading" formatted="false">"Reading system protocol hints…"</string>
+    <string name="protocol_unplugged" formatted="false">"Unplugged. Stale driver protocol values are not read."</string>
+    <string name="protocol_source_changed" formatted="false">"The power source changed. Reopen this page to read it again."</string>
+    <string name="help_title" formatted="false">"Keep DianBaoBao running"</string>
+    <string name="help_body" formatted="false">"1. Open the app once, then add the home screen widget.\n\n2. Without monitoring, delivered battery or power connection events refresh the widget. Device sleep, process termination and background restrictions may delay or prevent events; updates within seconds are not guaranteed. Manual refresh and metric switching remain available. While monitoring, samples are taken about every 10 seconds with the screen on and less often with it off. Device sleep may delay updates.\n\n3. If monitoring stops, check background activity, battery optimization and autostart settings. Names vary across devices and Xiaomi HyperOS versions. Restart monitoring manually after a reboot or force-stop.\n\n4. Alerts do not stop charging. Battery net power is estimated. Cell configuration, vendor readings and the phone’s own consumption affect how it compares with charger power.\n\n5. Unsupported readings show “Not available” or “N/A”. Diagnostics stay on this device unless you choose to copy and share them."</string>
+    <string name="channel_monitor" formatted="false">"Monitoring status"</string>
+    <string name="channel_monitor_description" formatted="false">"Current battery readings; monitoring can be stopped at any time"</string>
+    <string name="channel_alert" formatted="false">"Charge alerts"</string>
+    <string name="alert_notification_title" formatted="false">"DianBaoBao: reached "</string>
+    <string name="current_level_prefix" formatted="false">"Battery level "</string>
+    <string name="alert_notification_suffix" formatted="false">"% · Reminder only; your phone still manages charging."</string>
+    <string name="power_unavailable" formatted="false">"Net power unavailable"</string>
+    <string name="notification_power_format" formatted="false">"Battery net power ≈ %.2f W"</string>
+    <string name="notification_app_prefix" formatted="false">"DianBaoBao · "</string>
+    <string name="tap_details" formatted="false">" · Tap for details"</string>
+    <string name="pause_monitor_short" formatted="false">"Pause"</string>
+    <string name="widget_gauge_accessibility" formatted="false">"Battery level; tap to open DianBaoBao"</string>
+    <string name="widget_refresh_accessibility" formatted="false">"Refresh battery readings now"</string>
+    <string name="widget_switch_accessibility" formatted="false">"Switch between charging metrics and battery details"</string>
+    <string name="widget_alert_accessibility" formatted="false">"Enable battery level alerts; monitoring required"</string>
+    <string name="refresh_short" formatted="false">"Refresh"</string>
+    <string name="refresh_hint" formatted="false">"Tap refresh"</string>
+    <string name="reading_short" formatted="false">"Reading"</string>
+    <string name="gauge_after_add" formatted="false">"Shows battery level after adding; tap to open DianBaoBao"</string>
+    <string name="refresh_data_hint" formatted="false">"Tap refresh for readings"</string>
+    <string name="battery_net_note" formatted="false">"Battery net values · Estimated power"</string>
+    <string name="thermal_details" formatted="false">"Battery details"</string>
+    <string name="start_monitor_short" formatted="false">"Monitor"</string>
+    <string name="widget_name" formatted="false">"DianBaoBao · Battery widget"</string>
+    <string name="duration_hours_minutes" formatted="false">"%1$dh %2$dm"</string>
+    <string name="duration_minutes" formatted="false">"%1$dm"</string>
+    <string name="eta_format" formatted="false">"System estimate: %s to full"</string>
+    <string name="cap_display_source" formatted="false">"\nDisplay basis: "</string>
+    <string name="cap_source_protocol" formatted="false">"Driver protocol hint"</string>
+    <string name="cap_source_power" formatted="false">"Current battery net power"</string>
+    <string name="done" formatted="false">"Done"</string>
+    <string name="glass_alert_hint" formatted="false">"Get an alert at your target level. Charging continues. Monitoring is required."</string>
+    <string name="glass_unit_title" formatted="false">"Raw device current unit"</string>
+    <string name="glass_unit_ua" formatted="false">"μA · Standard"</string>
+    <string name="glass_unit_ma" formatted="false">"mA · Device"</string>
+    <string name="glass_reverse_hint" formatted="false">"Correct the charge/discharge sign"</string>
+    <string name="glass_settings_short" formatted="false">"Settings"</string>
+    <string name="standby_title" formatted="false">"Charging stand"</string>
+    <string name="standby_service" formatted="false">"DianBaoBao · Charging screensaver"</string>
+    <string name="standby_intro" formatted="false">"Place your charging phone sideways for a quiet clock and battery dashboard.\n\nWired and wireless power are supported. Readings are sampled about every 10 seconds while visible; system events may add updates. This does not start monitoring or accumulate Wh. Tap to reveal controls, change the clock or use dim night colors. Unplugging ends the session.\n\nThis is a dim display, not hardware Always On Display. The screen uses power. Small position shifts reduce static placement but cannot guarantee burn-in prevention.\n\nAuto entry works while this app is in the foreground, powered and in landscape. Alternatively, select DianBaoBao in system screensaver settings and choose charging activation. Availability, activation and orientation depend on your device. Pressing the power button usually does not start a screensaver."</string>
+    <string name="standby_enter" formatted="false">"Enter"</string>
+    <string name="standby_system" formatted="false">"Screen saver settings"</string>
+    <string name="standby_auto" formatted="false">"Auto-enter in landscape"</string>
+    <string name="standby_auto_hint" formatted="false">"Applies immediately; only while DianBaoBao is open and powered"</string>
+    <string name="standby_no_settings" formatted="false">"Screen saver settings are unavailable. Use Enter instead."</string>
+    <string name="standby_night" formatted="false">"Night"</string>
+    <string name="standby_day" formatted="false">"Day"</string>
+    <string name="standby_clock" formatted="false">"Clock"</string>
+    <string name="standby_exit" formatted="false">"Exit charging stand"</string>
+    <string name="standby_updated" formatted="false">"Readings updated"</string>
+    <string name="standby_touch_hint" formatted="false">"Tap for controls"</string>
+</resources>

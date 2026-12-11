@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:id="@+id/widget_header" android:layout_width="match_parent" android:layout_height="32dp" android:gravity="center_vertical">
+        <ImageView android:layout_width="22dp" android:layout_height="25dp" android:src="@drawable/ic_bolt" android:importantForAccessibility="no"/>
+        <TextView android:id="@+id/widget_status" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical" android:layout_marginLeft="7dp" android:text="@string/reading_short" android:textColor="#F1FFF7" android:textSize="16sp" android:textStyle="bold" android:maxLines="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="11sp" android:autoSizeMaxTextSize="16sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" android:textColor="#86A395" android:textSize="11sp" android:layout_marginLeft="8dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:gravity="center_vertical">
+        <ImageView android:id="@+id/widget_gauge" android:layout_width="0dp" android:layout_weight="1.25" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/widget_gauge_idle" android:contentDescription="@string/gauge_after_add"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:orientation="vertical" android:layout_marginLeft="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="9dp" android:background="@drawable/widget_metric">
+                <TextView android:id="@+id/widget_label1" style="@style/WidgetMetricLabel" android:text="@string/voltage"/>
+                <TextView android:id="@+id/widget_metric1" style="@style/WidgetMetricValue" android:text="—"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="9dp" android:layout_marginTop="5dp" android:background="@drawable/widget_metric">
+                <TextView android:id="@+id/widget_label2" style="@style/WidgetMetricLabel" android:text="@string/current"/>
+                <TextView android:id="@+id/widget_metric2" style="@style/WidgetMetricValue" android:text="—"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="9dp" android:layout_marginTop="5dp" android:background="@drawable/widget_metric">
+                <TextView android:id="@+id/widget_label3" style="@style/WidgetMetricLabel" android:text="@string/power"/>
+                <TextView android:id="@+id/widget_metric3" style="@style/WidgetMetricValue" android:textColor="#45FFA5" android:text="—"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="9dp" android:layout_marginTop="5dp" android:background="@drawable/widget_metric">
+                <TextView android:id="@+id/widget_label4" style="@style/WidgetMetricLabel" android:text="@string/temperature"/>
+                <TextView android:id="@+id/widget_metric4" style="@style/WidgetMetricValue" android:text="—"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="18dp" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/widget_updated" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/refresh_data_hint" android:textColor="#718E7E" android:textSize="9sp" android:maxLines="1"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/battery_net_note" android:textColor="#60796D" android:textSize="8sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="57dp" android:gravity="center_vertical">
+        <LinearLayout android:id="@+id/widget_refresh" style="@style/WidgetAction" android:contentDescription="@string/widget_refresh_accessibility">
+            <ImageView style="@style/WidgetActionIcon" android:src="@drawable/ic_refresh"/>
+            <TextView style="@style/WidgetActionLabel" android:text="@string/refresh_short"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_switch" style="@style/WidgetAction" android:layout_marginLeft="6dp">
+            <ImageView style="@style/WidgetActionIcon" android:src="@drawable/ic_temperature"/>
+            <TextView android:id="@+id/widget_switch_label" style="@style/WidgetActionLabel" android:text="@string/thermal_details"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/widget_monitor" style="@style/WidgetAction" android:layout_marginLeft="6dp">
+            <ImageView android:id="@+id/widget_monitor_icon" style="@style/WidgetActionIcon" android:src="@drawable/ic_power"/>
+            <TextView android:id="@+id/widget_monitor_label" style="@style/WidgetActionLabel" android:text="@string/start_monitor_short" android:textColor="#45FFA5"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,302 @@
+[
+  {
+    "path": "app/build.gradle",
+    "bytes": 374,
+    "sha256": "BB871ACDEBD02556CA69E4577580441A7C6DFCE3DC9A0FCC004E6C9FC1E3F693"
+  },
+  {
+    "path": "app/src/main/AndroidManifest.xml",
+    "bytes": 1856,
+    "sha256": "BD865DD99AE7FAACB787AB2D3B931F84176B94BE6C8671A9E6C827CF60FCA86E"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/BatteryApp.java",
+    "bytes": 527,
+    "sha256": "E1C4E4DDA45D83B52DD3507FED195DD84862E3B80CBA23C11F233F90DACCA094"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/BatteryMath.java",
+    "bytes": 859,
+    "sha256": "685FD22AB03C889CF288AA357F30D83BE28BAB472A6040A37BE4FA80E7198149"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/BatterySnapshot.java",
+    "bytes": 6223,
+    "sha256": "35EBC7280E2E8F715EBAC2D8C68347E117663F1E8EF982FA25DEB842EB48C75F"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/BatteryWidget.java",
+    "bytes": 9818,
+    "sha256": "4DF630B25D34C8103EB8FEDE89417984FA7143FF5A4D3D06BD7645000BCE5669"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/ChargeMode.java",
+    "bytes": 1611,
+    "sha256": "5CF04B0AD58109C90C0CECD0F77AA69D25658F8A075752A9F467FAC418D8B134"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/ChargeProtocol.java",
+    "bytes": 2387,
+    "sha256": "D8F677419FE73280D6C2AEDA8C2FB6F3A18991B5A942F61D135EE9215737A099"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/GaugeView.java",
+    "bytes": 5092,
+    "sha256": "562F307951EE1A09376D49184722E96F9A59F2EEA25F431AE51CFCC591F73FB1"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/L.java",
+    "bytes": 1118,
+    "sha256": "3A71AFCF64AC1661739AD49FACBBE7B03569E31B9C9221141E9EF0668BC42563"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/MainActivity.java",
+    "bytes": 22306,
+    "sha256": "0D60B433F6BE79D1B62D74CD738CD960ACE4889648683603AE11ADCC9B8B1564"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/MonitorService.java",
+    "bytes": 7326,
+    "sha256": "FFB80E74A2DBDE8F1BBFED94D54CF9CBFCDA9C4719A55C3ACF9BC7B76D52F147"
+  },
+  {
+    "path": "app/src/main/java/com/dianbaobao/app/Prefs.java",
+    "bytes": 261,
+    "sha256": "C9CCD07D92B97C6210887C9C50C065D602D6CF4CF654E3FA30B5572B9D28E391"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_bell.xml",
+    "bytes": 407,
+    "sha256": "53F912EE471D187589081F5AF557D435F304E0ADB476E07E0EF6967A876CD73A"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_bell_active.xml",
+    "bytes": 425,
+    "sha256": "A337EE5DEE2578B2F367E592342D94576C3E4E56A7DBD22B11B87916EB9716DC"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_bolt.xml",
+    "bytes": 263,
+    "sha256": "A8BF7CCB474996E2A2B3E307310080CCAB267BFF444740E1671F9ECF283D1372"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_launcher.xml",
+    "bytes": 736,
+    "sha256": "3E80887BD40F330A7D72B23FAFA93703D05F714A0D61F33593DD55863EE55E78"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_notification.xml",
+    "bytes": 328,
+    "sha256": "009B6CC6646D1400B5B095DA86BEA8433DC4C7AA3E309004D7E9EB78704564C2"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_parameters.xml",
+    "bytes": 437,
+    "sha256": "759BA3EF51ED96E2FD3B8F11E8305EC2601A215CFA8D8117A1F7E2F5DCF1D71E"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_pause.xml",
+    "bytes": 343,
+    "sha256": "13C037BE53332004A0E73F4AFF291A06F01C758BD8B44B1928C564BDC32F973C"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_power.xml",
+    "bytes": 345,
+    "sha256": "82E8AB36AE08BD571EC01C568722D8487188E7A320007B67A462DDC728393178"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_refresh.xml",
+    "bytes": 382,
+    "sha256": "82DD37AB33C17CC92F8AE67446F5E2EC398292771B2E11A859363B61100968F0"
+  },
+  {
+    "path": "app/src/main/res/drawable/ic_temperature.xml",
+    "bytes": 415,
+    "sha256": "E41268B18799718361D64C91A1129957ACF523E8000D1F1492DD41DC9EE6ACDF"
+  },
+  {
+    "path": "app/src/main/res/drawable/widget_action_inset.xml",
+    "bytes": 274,
+    "sha256": "69F2FB6F0D9185873F80019CC5D2FCDF06CC5F8785475E42357B32A1CF3DE39B"
+  },
+  {
+    "path": "app/src/main/res/drawable/widget_bg.xml",
+    "bytes": 582,
+    "sha256": "04E69DE3D9D7EC1DE3B64DB6E1A5082B7B48FE9F4FA220BACD75F2C0A356789F"
+  },
+  {
+    "path": "app/src/main/res/drawable/widget_button.xml",
+    "bytes": 311,
+    "sha256": "152F69532B028FCA4ADDD2BE43B307AC39EADD796A6896E8415C8BB35FEBCC9E"
+  },
+  {
+    "path": "app/src/main/res/drawable/widget_gauge_idle.xml",
+    "bytes": 622,
+    "sha256": "62698522BFE57EB80D3D627B34699A6A122BF2D234DA18C6364228AF7E5CBE17"
+  },
+  {
+    "path": "app/src/main/res/drawable/widget_metric.xml",
+    "bytes": 264,
+    "sha256": "CB5B2E651DC436ACBAFD820B7EB58865FFC497452A7127DB8894DB88CFF4A535"
+  },
+  {
+    "path": "app/src/main/res/drawable/widget_metric_inset.xml",
+    "bytes": 203,
+    "sha256": "CA2BBADC654DDF05AACAA9323AE17E16820348984409AB7FCA1596D81DA18AFD"
+  },
+  {
+    "path": "app/src/main/res/layout/battery_widget_compact.xml",
+    "bytes": 5815,
+    "sha256": "B3D7C572B7FA42E240A7263AA67B6E2B3BBE2DCBF737E07FFD344C776E92FD7F"
+  },
+  {
+    "path": "app/src/main/res/layout/battery_widget_premium.xml",
+    "bytes": 6125,
+    "sha256": "252950A7CB15CC0830E1D366D41A7AD1DF47BB96D5EB0903E8E96DB9BD620AD3"
+  },
+  {
+    "path": "app/src/main/res/values/strings.xml",
+    "bytes": 19543,
+    "sha256": "C91FFF7BED40628998E85E129A1F878551FD457D3F1DF323C73E6A1775104ACB"
+  },
+  {
+    "path": "app/src/main/res/values/styles.xml",
+    "bytes": 5785,
+    "sha256": "02202E0BA7855BD4EE6BF4B89BDDC7312F8811A09FFB6FE31CAC3837ADDFA94D"
+  },
+  {
+    "path": "app/src/main/res/values-b+zh+Hans/strings.xml",
+    "bytes": 19380,
+    "sha256": "8EDE5BC65D510AD5FFA3CCA89D272985AE1C89045BE77C04ECFADB411474FFB7"
+  },
+  {
+    "path": "app/src/main/res/values-b+zh+Hant/strings.xml",
+    "bytes": 19560,
+    "sha256": "76E87A5197BDD244EA627324FD82FAC19F059E2D70CD22FFD83998097EA5E0FC"
+  },
+  {
+    "path": "app/src/main/res/values-zh/strings.xml",
+    "bytes": 19380,
+    "sha256": "8EDE5BC65D510AD5FFA3CCA89D272985AE1C89045BE77C04ECFADB411474FFB7"
+  },
+  {
+    "path": "app/src/main/res/xml/battery_widget_info.xml",
+    "bytes": 597,
+    "sha256": "D7BC4259AE884ED9046079905DBE93A49895F4175C57C716D98B1347AAA18B73"
+  },
+  {
+    "path": "app/src/main/res/xml/locales_config.xml",
+    "bytes": 237,
+    "sha256": "7F1E6603853ABFF32C2098CECBC66EE1546675C71542F8D9626E8FCF575FB13F"
+  },
+  {
+    "path": "build-apk.ps1",
+    "bytes": 4987,
+    "sha256": "7622D0E3AEBDDCE317C39E12D49CF31B9B94D95609ABBFBC7A57B7C57D7D1019"
+  },
+  {
+    "path": "build.gradle",
+    "bytes": 69,
+    "sha256": "048ECFEFE09971849FC8C9326DE9D0E8AF7E50E371AED980E2E1617124BB969F"
+  },
+  {
+    "path": "qa/audit-package.py",
+    "bytes": 5939,
+    "sha256": "92301F8DB0B4687196D96A1F9A3408BB5D1355B6B9C670052628148E042906AA"
+  },
+  {
+    "path": "qa/audit-rebuild.ps1",
+    "bytes": 3767,
+    "sha256": "D8F1BC6640F15D10D0929FB7ABEC3C3CDB3687DA1D53C4A7C4555EE721A91009"
+  },
+  {
+    "path": "qa/AuditMathProbe.java",
+    "bytes": 684,
+    "sha256": "125513B191C3F198BCD69ECCD2808E2067037C43B962C0D5327103D2F8E6B02F"
+  },
+  {
+    "path": "qa/build-qa.ps1",
+    "bytes": 2012,
+    "sha256": "C5AAF52FCDC2E7DC801360BBFB887327447C50B37DBC973C2AE7C26BE71F8604"
+  },
+  {
+    "path": "qa/check-localization.py",
+    "bytes": 1705,
+    "sha256": "4BF7E8A16E2E1663732BB6F8EE5C405622EF11348F039EF021F269DCAF08617E"
+  },
+  {
+    "path": "qa/device-check.ps1",
+    "bytes": 2412,
+    "sha256": "1423841689F7E4484A328FA4D08B521BBFEBFE6AD1D9C1E68453A0067EE2BB77"
+  },
+  {
+    "path": "qa/robo/InitialRenderTest.java",
+    "bytes": 3839,
+    "sha256": "CA8EC9E6116F451EB95E2ED63F7D0D1D16934B9D8A7A90E6C940870C6D4038AB"
+  },
+  {
+    "path": "qa/robo/NativeRenderTest.java",
+    "bytes": 16313,
+    "sha256": "A6B4E3773F82C80181D8D6446DB31CCED6D446535615CDF1C174F3D51DFF2285"
+  },
+  {
+    "path": "qa/robo/pom.xml",
+    "bytes": 841,
+    "sha256": "6A3AAF905C4B8D2157330386CAA7474AAA332E3D8AAF268DCADFFD4C7289CF4E"
+  },
+  {
+    "path": "qa/robo/render.ps1",
+    "bytes": 4190,
+    "sha256": "F02364A660FB213D4E4EC72B14E4CDFA17A95096B504B481CAC4A572C461E3D7"
+  },
+  {
+    "path": "qa/robo/SecurityAuditTest.java",
+    "bytes": 3854,
+    "sha256": "EB36C6AEDBB2345DC571E1147D85B56A333EF3C861BE8175B1367527B5FB49FE"
+  },
+  {
+    "path": "qa/start-ascii-emulator.ps1",
+    "bytes": 2351,
+    "sha256": "348C18874F35B0B4490522942E1F8C4ADC23F1D5FB2BF7E8E764B8955E49EF6D"
+  },
+  {
+    "path": "qa/stop-test-emulators.ps1",
+    "bytes": 477,
+    "sha256": "7D38FDBA0C43ABF987F8440A5DD4B9A85459AAAD1BFB7B01AE890BBF6AE5A962"
+  },
+  {
+    "path": "qa/VisualCheck.java",
+    "bytes": 4173,
+    "sha256": "6ACD24860662C300064DEB5F65B0976A2EFE4495AE626ED99A1FA04A6DAE6813"
+  },
+  {
+    "path": "settings.gradle",
+    "bytes": 271,
+    "sha256": "2913F5CF433F3607B02BADF4EFA15F97ADB7E82986A8222E0F7D2C323BEB1A13"
+  },
+  {
+    "path": "tests/BatteryMathTest.java",
+    "bytes": 1152,
+    "sha256": "0054563389BEC77B5EF64A5D2CD14487A908ED92C97DD7CCF32D3F78834BB4C7"
+  },
+  {
+    "path": "tests/ChargeModeTest.java",
+    "bytes": 1839,
+    "sha256": "5845266AC32BD1B86FEF45D123E5E3EEE50B46015AF1B99BBE6F30C657320BEF"
+  },
+  {
+    "path": "toolchain/download-ranged.ps1",
+    "bytes": 3564,
+    "sha256": "71A04583566F713738D539766D622CE4376609C58CD0286BD0BE19C6F373D5BF"
+  },
+  {
+    "path": "toolchain/start-test-emulator.ps1",
+    "bytes": 4042,
+    "sha256": "F951A195FE0BBFA63E0E9DA942B679E06A3DEAD3B9B3E4507E4C53108A00E19D"
+  },
+  {
+    "path": "tools/localize.py",
+    "bytes": 28870,
+    "sha256": "51B209BAA40E04008C0931E135D83A4702EF9C8D9C5CF10A4ADF20086419A2AE"
+  }
+]

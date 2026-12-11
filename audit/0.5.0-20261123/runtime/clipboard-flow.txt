@@ -1,0 +1,1 @@
+PASS: opening the app and displaying diagnostics left the clipboard empty. Explicitly pressing Copy populated it with diagnostic text. No product code reads the clipboard. Device/model/OS and battery readings are included in this user-initiated copy.

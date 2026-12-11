@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=DianBaoBao Local Trial
+Signer #1 certificate SHA-256 digest: 391781bc5bfeb8b9a873b5b5d639cd3c7518923072ea2a49397f8c54d3ace2e9
+Signer #1 certificate SHA-1 digest: 0e27cb4a4075b100d8595a817245a220b0b7e8c6
+Signer #1 certificate MD5 digest: b251b20b86fa3dc8b9f8c290072c9cca
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: da89379e6aefebdcb7c151411070b7271d3f5ac068861fc87d9aa432fc549925
+Signer #1 public key SHA-1 digest: c33b7f2ffc8aa3b22321e409739d3783aa0e225c
+Signer #1 public key MD5 digest: e78cf309289f58c1863de70a07c4cb3f

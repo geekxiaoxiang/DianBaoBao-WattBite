@@ -1,0 +1,2 @@
+Observed: MainActivity.create with start_alert=true changed alert_enabled from false to true without a button confirmation.
+Manifest declares MainActivity exported=true. This test demonstrates code-path behavior, not a real-device cross-app exploit. No data readout or arbitrary code execution is provided by this extra.
